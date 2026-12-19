@@ -1,0 +1,20 @@
+{
+  "name": "libapi",
+  "package": "libapi",
+  "version": "1.0.0",
+  "title": "مكتبة libapi للغة APL",
+  "description": "مكتبة libapi للغة APL. كلمات عربية للغة APL تلف حزمة libapi.",
+  "entry": "libapi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "libapi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "libapi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-libapi"
+}
